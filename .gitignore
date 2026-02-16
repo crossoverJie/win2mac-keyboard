@@ -1,0 +1,11 @@
+# Compiled binary
+swap_keys
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Claude
+.claude/
